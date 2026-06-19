@@ -1,6 +1,6 @@
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{ArchivZero}
-    [2020/12/30 (autoinst)  Style file for ArchivZero fonts.]
+    [2026/06/19 (autoinst)  Style file for ArchivZero fonts.]
 
 \RequirePackage{xkeyval}
 \newcommand*{\ArchivZero@scale}{1}
@@ -12,7 +12,7 @@
 \DeclareOptionX{tabular}{\edef\ArchivZero@figurealign{T}}
 \DeclareOptionX{proportional}{\edef\ArchivZero@figurealign{}}
 \DeclareOptionX{mainfont}{
-    \renewcommand{\familydefault}{\rmdefault}
+    \renewcommand{\familydefault}{\sfdefault}
 }
 \DeclareOptionX{semibold}{\edef\bfseries@rm{semibold}}
 \DeclareOptionX{bold}{\edef\bfseries@rm{bold}}
@@ -57,7 +57,7 @@
     {}
 
 \renewcommand*
-    {\rmdefault}
+    {\sfdefault}
     {ArchivZero-\ArchivZero@figurealign\ArchivZero@figurestyle}
 
 \endinput
